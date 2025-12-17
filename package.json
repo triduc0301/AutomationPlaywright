@@ -10,6 +10,11 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.57.0",
+    "@types/lodash.merge": "^4.6.9",
     "@types/node": "^25.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "lodash.merge": "^4.6.2"
   }
 }

@@ -1,0 +1,19 @@
+{
+    "common": {
+        "suite_config": {
+            "data": {},
+            "expect": {}
+        },
+        "case_config": {}
+    },
+    "by_env": {
+        "dev": {
+            "suite_config": {},
+            "case_config": {}
+        },
+        "production": {
+            "suite_config": {},
+            "case_config": {}
+        }
+    }
+}
